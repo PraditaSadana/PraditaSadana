@@ -35,7 +35,7 @@ I'm passionate about building web applications and Internet of Things (IoT) solu
 ### Frameworks & Tools
 
 <p>
-<img src="https://skillicons.dev/icons?i=laravel,git,github,vscode,arduino,postman,figma" />
+<img src="https://skillicons.dev/icons?i=laravel,git,github,vscode,arduino,figma" />
 </p>
 
 ### Currently Exploring
